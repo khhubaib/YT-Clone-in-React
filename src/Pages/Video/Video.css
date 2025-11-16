@@ -1,0 +1,7 @@
+.video-page{
+    display: flex;
+    justify-content: space-between;
+    padding:20px 2%;
+    background: #f9f9f9;
+    flex-wrap: wrap;
+}

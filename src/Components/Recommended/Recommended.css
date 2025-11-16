@@ -1,0 +1,23 @@
+.recommended{
+    flex-basis: 30%;
+}
+.side-recomm{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+.side-recomm img{
+    flex-basis:49% ;
+    width: 50%;
+}
+.side-recomm .recomm-info{
+    flex-basis: 48%;
+}
+.recomm-info{
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+.recomm-p{
+    font-size: 13px;
+    color: #5a5a5a;
+}
